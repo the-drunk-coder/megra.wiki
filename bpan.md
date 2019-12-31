@@ -1,4 +1,6 @@
-# `bpan` - Apply Brownian Stereo Panning to Event Stream
+# `bpan` - Brownian Stereo Panning
+
+Apply Brownian Stereo Panning to Event Stream.
 
 ## Examples
 
